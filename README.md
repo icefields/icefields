@@ -17,7 +17,7 @@ Software developer committed to advancing **open source** projects that prioriti
 At present, my main focus is developing **Power Ampache 2**, a comprehensive Android music streaming app designed in the Material You style. It integrates with Ampache, Nextcloud Music, and other compatible backends.
 This project reflects my dedication to reducing reliance on large corporations and empowering individuals through technology. 
 
-I also enjoy spending time ricing my **(Arch) Linux** system, **AwesomeWM** and **Hyprland**, writing **Lua**, Bash/xonsh, and Python scripts, and collaborating on various secondary projects.
+I also enjoy spending time ricing my **(Arch) Linux** system, **AwesomeWM**, **Lua**, Bash/Xonsh, and Python scripting, and collaborating on various secondary projects.
 
 This profile will also host the codebase for my seminars/coding clinics.
 
