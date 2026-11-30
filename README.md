@@ -8,7 +8,12 @@
 
 010011001110101011000110110100100110100
 ```
-> ⚠️ quick notice: **No AI-generated code is used in any of my repositories.** All code is human. Every function, class, and module is hand-crafted. No gods, no masters, no LLM. *No AI contribution will be approved in my open source projects.*
+> **⚠️ Notice on AI usage:** <br>
+All code in my repositories is human-written. **AI tools are never used to generate code.** <br>
+AI assistance is permitted for supporting tasks: code reviews, reports, and documentation. Provided the output is reviewed and approved by a human before it lands here.<br>
+Code contributions that are AI-generated will not be accepted in my open source projects.<br>
+**No gods. No masters. No LLM.**
+
 
 ## Luci4 / Icefields
 
