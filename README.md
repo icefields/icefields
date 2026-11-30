@@ -17,12 +17,12 @@ Code contributions that are AI-generated will not be accepted in my open source 
 
 ## Luci4 / Icefields
 
-Software developer committed to advancing **open source** projects that prioritize **freedom** and **privacy**. My work aims to harness technology with full control, ensuring transparency, security, and independence from major corporations.
+Software developer committed to open source, freedom, and privacy. I build technology I can fully control, transparent and independent from big tech and corporations.
 
-At present, my main focus is developing **Power Ampache 2** (Android) and **Power Ampache Qt** (Ubuntu Touch and Desktop), a comprehensive Android music streaming app designed in the Material You style. It integrates with Ampache, Nextcloud Music, and other compatible backends.
-This project reflects my dedication to reducing reliance on large corporations and empowering individuals through technology. 
+At present, my main focus is developing **Power Ampache 2** (Android) and **Power Ampache Qt** (Ubuntu Touch and Desktop), an Android music streaming app built with MaterialYou that connects to Ampache, Nextcloud Music, and other Ampache-compatible backends.
+No corporate algorithm deciding what you hear. 
 
-I also enjoy spending time ricing my **(Arch) Linux** system, **AwesomeWM**, **Lua**, Bash/Xonsh, and Python scripting, and collaborating on various secondary projects.
+I also enjoy ricing my **Arch Linux** machine, **AwesomeWM**, **Lua** programming, scripting in Python and xonsh, and collaborating on side projects.
 
 This profile will also host the codebase for my seminars/coding clinics.
 
