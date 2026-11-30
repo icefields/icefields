@@ -22,7 +22,7 @@ Software developer committed to open source, freedom, and privacy. I build techn
 At present, my main focus is developing **Power Ampache 2** (Android) and **Power Ampache Qt** (Ubuntu Touch and Desktop), an Android music streaming app built with MaterialYou that connects to Ampache, Nextcloud Music, and other Ampache-compatible backends.
 No corporate algorithm deciding what you hear. 
 
-I also enjoy ricing my **Arch Linux** machine, **AwesomeWM**, **Lua** programming, scripting in Python and xonsh, and collaborating on side projects.
+I also enjoy ricing my **Arch Linux** machine, **Awesome** window manager. Programming/scripting in **Lua** and Python, and collaborating on side projects.
 
 This profile will also host the codebase for my seminars/coding clinics.
 
