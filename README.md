@@ -11,7 +11,7 @@
 > **⚠️ Notice on AI usage:** <br>
 All code in my repositories is human-written. **AI tools are never used to generate code.** <br>
 AI assistance is permitted for supporting tasks: code reviews, reports, and documentation. Provided the output is reviewed and approved by a human before it lands here.<br>
-**Contributors:** AI-generated code _contributions_ are acceptable only if the contributor follows the project’s architecture and guidelines and can explain ALL of the submitted code. AI code will be rejected in any other case.<br>
+**Contributors:** AI-generated code _contributions_ are acceptable only if the contributor follows the project’s architecture and guidelines and can explain and understand ALL of the submitted code. AI code will be rejected in any other case.<br>
 
 
 ## Luci4 / Icefields
